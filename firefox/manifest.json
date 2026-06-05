@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Cubs Wrigley Neon",
+  "version": "1.0",
+  "description": "High-contrast Chicago Cubs City Connect and Neon browser theme.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "cubs-wrigley-neon@local.theme"
+    }
+  },
+  "theme": {
+    "colors": {
+      "frame": "#010610",
+      "frame_inactive": "#030B18",
+      "toolbar": "#071B47",
+      "toolbar_text": "#FFFFFF",
+      "toolbar_field": "#030B18",
+      "toolbar_field_text": "#FFFFFF",
+      "tab_line": "#FF3B30",
+      "tab_background_text": "#425668",
+      "tab_loading": "#A6D5FF",
+      "popup": "#010610",
+      "popup_text": "#FFFFFF",
+      "popup_highlight": "#FF3B30",
+      "popup_highlight_text": "#FFFFFF",
+      "sidebar": "#010610",
+      "sidebar_text": "#FFFFFF",
+      "sidebar_border": "#071B47",
+      "ntp_background": "#030B18",
+      "ntp_text": "#FFFFFF"
+    }
+  }
+}
